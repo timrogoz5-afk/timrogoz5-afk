@@ -1,6 +1,5 @@
 import hashlib
 import json
-import math
 import re
 import subprocess
 from pathlib import Path
@@ -43,16 +42,24 @@ def render(name, alt, draw):
         height = {"cover":202,"browser":172,"activity":192}[name]
         rect(1,1,878,height-2,bg,16,line)
         if name == "cover":
-            label(32,43,"@timrogoz5-afk",18,green,600,True)
-            label(29,111,"prodbyexx1",61,ink,700)
-            label(32,161,"Код и музыка",23,muted)
-            for i in range(53):
-                x = 432+i*8
-                for y in range(29,180,12):
-                    rect(x,y,2,2,line,1)
-                amp = (0.25 + 0.75*abs(math.sin(i*0.247))**3)
-                h = 3+int(74*amp*(0.62+0.38*math.cos(i*2.56))*abs(math.sin(i*math.pi/52))**0.55)
-                rect(x-1,102-h,5,h*2,bright if h>32 else green,2)
+            label(30,108,"prodbyexx1",61,ink,700)
+            label(34,150,"@timrogoz5-afk",20,muted,500,True)
+            purple = "#bc8cff" if dark else "#8250df"
+            for x in range(438,846,16):
+                for y in range(37,166,16):
+                    rect(x-1,y-1,2,2,line,1)
+            for color,path in [
+                (blue,"M486 101 C526 101 510 53 550 53 H646 C686 53 670 101 710 101"),
+                (purple,"M582 101 C622 101 606 149 646 149 H742 C782 149 766 101 806 101"),
+                (green,"M438 101 H822")]:
+                shapes.append(f'<path d="{path}" fill="none" stroke="{color}" stroke-width="4"/>')
+            for color,y,nodes in [(blue,53,[550,598,646]),(purple,149,[646,742]),
+                                  (green,101,[438,486,582,710,822])]:
+                for x in nodes:
+                    rect(x-9,y-9,18,18,color,9)
+                    rect(x-5,y-5,10,10,bg,5)
+            rect(805,84,34,34,"none",17,green)
+            rect(815,94,14,14,bright,7)
         elif name == "browser":
             label(30,52,"BrO2",36,ink,700)
             label(30,91,"Браузер для Windows",22)
@@ -98,7 +105,7 @@ weeks = [sum(d["contributionCount"] for d in w["contributionDays"])
 metrics = [(stats["total"+key+"Contributions"], title) for key,title in
            [("Commit","Коммиты"),("PullRequest","Pull requests"),("Issue","Issues")]]
 keep = set()
-cover = render("cover","prodbyexx1 · Код и музыка",None)
+cover = render("cover","prodbyexx1 · @timrogoz5-afk",None)
 browser = render("browser","BrO2 · Браузер для Windows · JavaScript и Electron",None)
 activity = render("activity"," · ".join(f"{title} {n}" for n,title in metrics),metrics)
 projects = []
