@@ -18,7 +18,7 @@
 
 ## Активность на GitHub
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark-30f71a22b5a6.svg"><img width="100%" src="assets/activity-light-169337de978a.svg" alt="Коммиты 153 · Pull requests 83 · Issues 14"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark-d87e55dad351.svg"><img width="100%" src="assets/activity-light-0e65102fe674.svg" alt="Коммиты 154 · Pull requests 83 · Issues 14"></picture>
 
 ### Последние коммиты
 
