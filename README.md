@@ -1,4 +1,4 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/cover-dark-69642409a007.svg"><img width="100%" src="assets/cover-light-4a8ebb26894c.svg" alt="prodbyexx1 · @timrogoz5-afk"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/cover-dark-7ee6ef8ec90b.svg"><img width="100%" src="assets/cover-light-ea095b4f34f3.svg" alt="prodbyexx1 · @timrogoz5-afk · FL Studio"></picture>
 
 <p align="center">
   <a href="https://github.com/timrogoz5-afk/BrO2"><b>BrO2</b></a>　·　<a href="https://muz.lc/prodbyexx1"><b>Музыка</b></a>　·　<a href="https://github.com/timrogoz5-afk?tab=repositories"><b>Репозитории</b></a>　·　<a href="https://github.com/pulls?q=is%3Apr+author%3Atimrogoz5-afk+is%3Amerged"><b>Принятые PR</b></a>
@@ -18,7 +18,7 @@
 
 ## Активность на GitHub
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark-56f3570fd46c.svg"><img width="100%" src="assets/activity-light-675bbd6b2281.svg" alt="Коммиты 155 · Pull requests 83 · Issues 14"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark-7df95dcd0f6b.svg"><img width="100%" src="assets/activity-light-f01cc50b9396.svg" alt="Коммиты 156 · Pull requests 83 · Issues 14"></picture>
 
 ### Последние коммиты
 

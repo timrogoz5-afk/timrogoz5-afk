@@ -44,22 +44,15 @@ def render(name, alt, draw):
         if name == "cover":
             label(30,108,"prodbyexx1",61,ink,700)
             label(34,150,"@timrogoz5-afk",20,muted,500,True)
-            purple = "#bc8cff" if dark else "#8250df"
-            for x in range(438,846,16):
-                for y in range(37,166,16):
-                    rect(x-1,y-1,2,2,line,1)
-            for color,path in [
-                (blue,"M486 101 C526 101 510 53 550 53 H646 C686 53 670 101 710 101"),
-                (purple,"M582 101 C622 101 606 149 646 149 H742 C782 149 766 101 806 101"),
-                (green,"M438 101 H822")]:
-                shapes.append(f'<path d="{path}" fill="none" stroke="{color}" stroke-width="4"/>')
-            for color,y,nodes in [(blue,53,[550,598,646]),(purple,149,[646,742]),
-                                  (green,101,[438,486,582,710,822])]:
-                for x in nodes:
-                    rect(x-9,y-9,18,18,color,9)
-                    rect(x-5,y-5,10,10,bg,5)
-            rect(805,84,34,34,"none",17,green)
-            rect(815,94,14,14,bright,7)
+            # Monochrome FL Studio fruit, drawn in the theme's foreground.
+            shapes.append(f'<g transform="translate(627 21) scale(1.03)" fill="{ink}">')
+            for path in [
+                "M31 46 C12 48 4 62 3 92 C1 123 9 153 24 153 C38 153 62 120 76 94 Q84 79 82 73 L73 63 C64 79 46 86 36 70 Q29 61 31 46 Z",
+                "M2 36 Q21 6 55 31 Q66 10 84 1 Q86 1 85 4 Q68 16 60 34 C90 35 105 53 96 79 Q88 77 73 56 C62 79 42 79 36 60 Q33 51 37 40 Q23 40 6 46 Q9 34 27 31 Q13 31 2 36 Z"
+            ]:
+                shapes.append(f'<path d="{path}"/>')
+            shapes.append(f'<path fill="{bg}" d="M12 85 Q11 62 26 55 Q17 65 16 85 Q14 90 12 85 Z"/>')
+            shapes.append('</g>')
         elif name == "browser":
             label(30,52,"BrO2",36,ink,700)
             label(30,91,"Браузер для Windows",22)
@@ -105,7 +98,7 @@ weeks = [sum(d["contributionCount"] for d in w["contributionDays"])
 metrics = [(stats["total"+key+"Contributions"], title) for key,title in
            [("Commit","Коммиты"),("PullRequest","Pull requests"),("Issue","Issues")]]
 keep = set()
-cover = render("cover","prodbyexx1 · @timrogoz5-afk",None)
+cover = render("cover","prodbyexx1 · @timrogoz5-afk · FL Studio",None)
 browser = render("browser","BrO2 · Браузер для Windows · JavaScript и Electron",None)
 activity = render("activity"," · ".join(f"{title} {n}" for n,title in metrics),metrics)
 projects = []
