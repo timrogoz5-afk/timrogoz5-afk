@@ -18,15 +18,15 @@
 
 ## Активность на GitHub
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark-d9d46948fb95.svg"><img width="100%" src="assets/activity-light-8881abecd3f4.svg" alt="Коммиты 169 · Pull requests 83 · Issues 34"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark-1087d63aa68d.svg"><img width="100%" src="assets/activity-light-93aad07bf00f.svg" alt="Коммиты 172 · Pull requests 83 · Issues 34"></picture>
 
 ### Последние коммиты
 
 | Дата | Коммит | Изменение |
 | :--- | :--- | :--- |
+| 2026-12-23 | [`b7a2842`](https://github.com/timrogoz5-afk/umc22-pulse/commit/b7a284297ec49fe6081f83e9d57e7d24e4fe82a1) | **umc22-pulse** · Add low&#45;latency WASAPI exclusive recording for UMC22 Pulse |
 | 2026-12-23 | [`d0f5cd8`](https://github.com/timrogoz5-afk/umc22-pulse/commit/d0f5cd8e522219d973690b1d3722c46a49b36ef8) | **umc22-pulse** · Add experimental Windows USB Audio mode and request shorter WASAPI periods |
 | 2026-12-23 | [`9beb57c`](https://github.com/timrogoz5-afk/umc22-pulse/commit/9beb57c174dfa647a9edd790df3bcef20a612cb8) | **umc22-pulse** · Default to English and place language switches above each guide |
 | 2026-12-23 | [`b0ecae4`](https://github.com/timrogoz5-afk/umc22-pulse/commit/b0ecae43f2e2c70186a1c712dbd97ec71b80d325) | **umc22-pulse** · Add complete English documentation alongside Russian guides and issue template |
-| 2026-12-23 | [`574ac58`](https://github.com/timrogoz5-afk/umc22-pulse/commit/574ac58b9420ee9b02e17a72347090b9a46dd0ac) | **umc22-pulse** · Rewrite UMC22 Pulse 4&#46;0 in Rust with ASIO&#44; WASAPI and diagnostic hosts |
 
 <sub>Публичные данные GitHub · [Автообновление каждые 6 часов](https://github.com/timrogoz5-afk/timrogoz5-afk/actions/workflows/refresh.yml)</sub>
