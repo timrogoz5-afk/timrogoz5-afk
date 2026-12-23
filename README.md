@@ -18,15 +18,15 @@
 
 ## Активность на GitHub
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark-c11873276985.svg"><img width="100%" src="assets/activity-light-7f72127a52e9.svg" alt="Коммиты 158 · Pull requests 83 · Issues 14"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark-d9d46948fb95.svg"><img width="100%" src="assets/activity-light-8881abecd3f4.svg" alt="Коммиты 169 · Pull requests 83 · Issues 34"></picture>
 
 ### Последние коммиты
 
 | Дата | Коммит | Изменение |
 | :--- | :--- | :--- |
-| 2026-12-21 | [`630ffd2`](https://github.com/endercodezz/camarades/commit/630ffd2e139c62830f4aaf7f9330df01d6ebc2fb) | **camarades** · Выровнять отступы карточек настройки 2FA и тестового чата |
-| 2026-12-21 | [`b99e20f`](https://github.com/endercodezz/camarades/commit/b99e20f8f8d412b63c383e3a735cb0685bcf7f58) | **camarades** · Объединить управление лимитами и счётчиками команды |
-| 2026-12-21 | [`15602b3`](https://github.com/endercodezz/camarades/commit/15602b3f4465544ed10ee65cb0b3d8aa0359a76c) | **camarades** · Показывать локальный QR&#45;код при настройке TOTP |
-| 2026-12-21 | [`28eeda5`](https://github.com/endercodezz/camarades/commit/28eeda55eb2b59dc8857e0094fa58bda62a74735) | **camarades** · Добавить Mistral&#44; DeepSeek&#44; Gemini по ключу и Google OAuth для Gemini &#40;&#35;91&#8211;94&#41; |
+| 2026-12-23 | [`d0f5cd8`](https://github.com/timrogoz5-afk/umc22-pulse/commit/d0f5cd8e522219d973690b1d3722c46a49b36ef8) | **umc22-pulse** · Add experimental Windows USB Audio mode and request shorter WASAPI periods |
+| 2026-12-23 | [`9beb57c`](https://github.com/timrogoz5-afk/umc22-pulse/commit/9beb57c174dfa647a9edd790df3bcef20a612cb8) | **umc22-pulse** · Default to English and place language switches above each guide |
+| 2026-12-23 | [`b0ecae4`](https://github.com/timrogoz5-afk/umc22-pulse/commit/b0ecae43f2e2c70186a1c712dbd97ec71b80d325) | **umc22-pulse** · Add complete English documentation alongside Russian guides and issue template |
+| 2026-12-23 | [`574ac58`](https://github.com/timrogoz5-afk/umc22-pulse/commit/574ac58b9420ee9b02e17a72347090b9a46dd0ac) | **umc22-pulse** · Rewrite UMC22 Pulse 4&#46;0 in Rust with ASIO&#44; WASAPI and diagnostic hosts |
 
 <sub>Публичные данные GitHub · [Автообновление каждые 6 часов](https://github.com/timrogoz5-afk/timrogoz5-afk/actions/workflows/refresh.yml)</sub>
