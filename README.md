@@ -18,15 +18,15 @@
 
 ## Активность на GitHub
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark-1087d63aa68d.svg"><img width="100%" src="assets/activity-light-93aad07bf00f.svg" alt="Коммиты 172 · Pull requests 83 · Issues 34"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark-a97570ef98c6.svg"><img width="100%" src="assets/activity-light-c2c61e201b5b.svg" alt="Коммиты 176 · Pull requests 85 · Issues 34"></picture>
 
 ### Последние коммиты
 
 | Дата | Коммит | Изменение |
 | :--- | :--- | :--- |
+| 2026-12-25 | [`ace2528`](https://github.com/timrogoz5-afk/umc22-pulse/commit/ace25284a82cb0d9be05f8a14048e817c7244fdd) | **umc22-pulse** · Keep one project checkout and direct Cargo downloads and temporary files to&#8230; |
+| 2026-12-25 | [`7bea47c`](https://github.com/timrogoz5-afk/umc22-pulse/commit/7bea47c578d4d255742ce0b550ed77622a378434) | **umc22-pulse** · Fix ASIO contracts and stream timing&#44; negotiate device profiles and add ana&#8230; |
 | 2026-12-23 | [`b7a2842`](https://github.com/timrogoz5-afk/umc22-pulse/commit/b7a284297ec49fe6081f83e9d57e7d24e4fe82a1) | **umc22-pulse** · Add low&#45;latency WASAPI exclusive recording for UMC22 Pulse |
 | 2026-12-23 | [`d0f5cd8`](https://github.com/timrogoz5-afk/umc22-pulse/commit/d0f5cd8e522219d973690b1d3722c46a49b36ef8) | **umc22-pulse** · Add experimental Windows USB Audio mode and request shorter WASAPI periods |
-| 2026-12-23 | [`9beb57c`](https://github.com/timrogoz5-afk/umc22-pulse/commit/9beb57c174dfa647a9edd790df3bcef20a612cb8) | **umc22-pulse** · Default to English and place language switches above each guide |
-| 2026-12-23 | [`b0ecae4`](https://github.com/timrogoz5-afk/umc22-pulse/commit/b0ecae43f2e2c70186a1c712dbd97ec71b80d325) | **umc22-pulse** · Add complete English documentation alongside Russian guides and issue template |
 
 <sub>Публичные данные GitHub · [Автообновление каждые 6 часов](https://github.com/timrogoz5-afk/timrogoz5-afk/actions/workflows/refresh.yml)</sub>
