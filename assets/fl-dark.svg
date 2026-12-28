@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="182" viewBox="0 0 128 182">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      #fl { transform-origin: 60px 100px; animation: drift 5s ease-in-out infinite }
+      #leaves { transform-origin: 66px 56px; animation: tilt 5s ease-in-out infinite }
+    }
+    @keyframes drift {
+      0%, 100% { transform: translateY(3px) rotate(1deg) }
+      50% { transform: translateY(-4px) rotate(-2deg) }
+    }
+    @keyframes tilt {
+      0%, 38%, 66%, 100% { transform: rotate(0deg) }
+      47% { transform: rotate(-6deg) }
+      55% { transform: rotate(3deg) }
+    }
+  </style>
+  <g id="fl" fill="#f0f6fc">
+    <g transform="translate(14 14)">
+      <path fill-rule="evenodd" d="M31 46 C12 48 4 62 3 92 C1 123 9 153 24 153 C38 153 62 120 76 94 Q84 79 82 73 L73 63 C64 79 46 86 36 70 Q29 61 31 46 Z M12 85 Q11 62 26 55 Q17 65 16 85 Q14 90 12 85 Z"/>
+    </g>
+    <g id="leaves">
+      <path transform="translate(14 14)" d="M2 36 Q21 6 55 31 Q66 10 84 1 Q86 1 85 4 Q68 16 60 34 C90 35 105 53 96 79 Q88 77 73 56 C62 79 42 79 36 60 Q33 51 37 40 Q23 40 6 46 Q9 34 27 31 Q13 31 2 36 Z"/>
+    </g>
+  </g>
+</svg>
