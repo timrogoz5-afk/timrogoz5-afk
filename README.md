@@ -1,4 +1,4 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/cover-dark-7ee6ef8ec90b.svg"><img width="100%" src="assets/cover-light-ea095b4f34f3.svg" alt="prodbyexx1 · @timrogoz5-afk · FL Studio"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/cover-dark-ccc927388d19.svg"><img width="100%" src="assets/cover-light-0396ffed36b3.svg" alt="prodbyexx1 · @timrogoz5-afk · FL Studio"></picture>
 
 <p align="center">
   <a href="https://github.com/timrogoz5-afk/BrO2"><b>BrO2</b></a>　·　<a href="https://muz.lc/prodbyexx1"><b>Музыка</b></a>　·　<a href="https://github.com/timrogoz5-afk?tab=repositories"><b>Репозитории</b></a>　·　<a href="https://github.com/pulls?q=is%3Apr+author%3Atimrogoz5-afk+is%3Amerged"><b>Принятые PR</b></a>

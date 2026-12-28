@@ -22,6 +22,77 @@ def search(kind, q, count=1):
         **({"sort": "committer-date"} if kind == "commits" else {}))))
 
 
+def fl_studio(ink, muted, bg):
+    # One beat every 500 ms. Stagger the meters outward from the fruit.
+    bars = []
+    for i, h in enumerate((16, 36, 58, 30, 44, 18, 30, 48, 23, 12, 26, 13, 6)):
+        bars.append(f'<rect x="{73 + i * 8}" y="{-h / 2:g}" width="4" height="{h}" '
+                    f'rx="2" opacity="{0.9 - i * .05:.2f}" style="animation-delay:-{1000 - 36*i}ms"/>')
+    return f'''
+<style>
+  @media (prefers-reduced-motion: no-preference) {{
+    #fruit {{ transform-origin: 44px 98px; animation: bounce 2s ease-in-out infinite }}
+    #leaves {{ transform-origin: 51px 44px; animation: sway 1s ease-in-out -80ms infinite }}
+    #meter rect {{ animation: level 1s ease-in-out infinite }}
+    .glint {{ animation: sweep 4s ease-in-out infinite }}
+  }}
+  @keyframes bounce {{
+    0%, 50%, 100% {{ transform: translateY(3px) rotate(0deg) scale(1.05, .94) }}
+    11% {{ transform: translateY(-9px) rotate(-6deg) scale(.98, 1.02) }}
+    25%, 75% {{ transform: translateY(2px) rotate(0deg) scale(1.03, .97) }}
+    36%, 86% {{ transform: translateY(-6px) rotate(5deg) scale(.99, 1.01) }}
+    61% {{ transform: translateY(-6px) rotate(-4deg) scale(.99, 1.01) }}
+  }}
+  @keyframes sway {{
+    0%, 100% {{ transform: rotate(4deg) }}
+    50% {{ transform: rotate(-4deg) }}
+  }}
+  @keyframes level {{
+    0%, 100% {{ transform: scaleY(1.25) }}
+    20%, 72% {{ transform: scaleY(.32) }}
+    34%, 86% {{ transform: scaleY(.64) }}
+    50% {{ transform: scaleY(1) }}
+  }}
+  @keyframes sweep {{
+    0%, 60% {{ transform: translateX(0) }}
+    100% {{ transform: translateX(210px) }}
+  }}
+</style>
+<defs>
+  <linearGradient id="finish" x2="35%" y2="100%">
+    <stop stop-color="{ink}"/>
+    <stop offset="1" stop-color="{ink}" stop-opacity=".76"/>
+  </linearGradient>
+  <linearGradient id="shine">
+    <stop stop-color="white" stop-opacity="0"/>
+    <stop offset=".5" stop-color="white" stop-opacity=".5"/>
+    <stop offset="1" stop-color="white" stop-opacity="0"/>
+  </linearGradient>
+  <clipPath id="body">
+    <path d="M31 46 C12 48 4 62 3 92 C1 123 9 153 24 153 C38 153 62 120 76 94 Q84 79 82 73 L73 63 C64 79 46 86 36 70 Q29 61 31 46 Z"/>
+  </clipPath>
+  <clipPath id="crown">
+    <path d="M2 36 Q21 6 55 31 Q66 10 84 1 Q86 1 85 4 Q68 16 60 34 C90 35 105 53 96 79 Q88 77 73 56 C62 79 42 79 36 60 Q33 51 37 40 Q23 40 6 46 Q9 34 27 31 Q13 31 2 36 Z"/>
+  </clipPath>
+  <g id="surface">
+    <rect width="100" height="155" fill="url(#finish)"/>
+    <g class="glint"><rect x="-55" width="50" height="155" fill="url(#shine)" transform="skewX(-18)"/></g>
+  </g>
+  <g id="meter" fill="{muted}">{''.join(bars)}</g>
+</defs>
+<g transform="translate(677 102)">
+  <use href="#meter"/>
+  <use href="#meter" transform="scale(-1 1)"/>
+</g>
+<g transform="translate(627 23) scale(1.02)">
+  <g id="fruit">
+    <use href="#surface" clip-path="url(#body)"/>
+    <path fill="{bg}" d="M12 85 Q11 62 26 55 Q17 65 16 85 Q14 90 12 85 Z"/>
+    <g id="leaves"><use href="#surface" clip-path="url(#crown)"/></g>
+  </g>
+</g>'''
+
+
 def render(name, alt, draw):
     links = []
     for theme in ("dark", "light"):
@@ -44,15 +115,7 @@ def render(name, alt, draw):
         if name == "cover":
             label(30,108,"prodbyexx1",61,ink,700)
             label(34,150,"@timrogoz5-afk",20,muted,500,True)
-            # Monochrome FL Studio fruit, drawn in the theme's foreground.
-            shapes.append(f'<g transform="translate(627 21) scale(1.03)" fill="{ink}">')
-            for path in [
-                "M31 46 C12 48 4 62 3 92 C1 123 9 153 24 153 C38 153 62 120 76 94 Q84 79 82 73 L73 63 C64 79 46 86 36 70 Q29 61 31 46 Z",
-                "M2 36 Q21 6 55 31 Q66 10 84 1 Q86 1 85 4 Q68 16 60 34 C90 35 105 53 96 79 Q88 77 73 56 C62 79 42 79 36 60 Q33 51 37 40 Q23 40 6 46 Q9 34 27 31 Q13 31 2 36 Z"
-            ]:
-                shapes.append(f'<path d="{path}"/>')
-            shapes.append(f'<path fill="{bg}" d="M12 85 Q11 62 26 55 Q17 65 16 85 Q14 90 12 85 Z"/>')
-            shapes.append('</g>')
+            shapes.append(fl_studio(ink, muted, bg))
         elif name == "browser":
             label(30,52,"BrO2",36,ink,700)
             label(30,91,"Браузер для Windows",22)
