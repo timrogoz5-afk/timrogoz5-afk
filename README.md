@@ -1,20 +1,7 @@
-## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/fl-dark.svg"><img src="assets/fl-light.svg" alt="FL Studio" width="28" height="40" align="absmiddle"></picture>&nbsp;prodbyexx1
-
-Пишу [музыку](https://muz.lc/prodbyexx1) в FL Studio и софт под Windows.
-
-**[UMC22 Pulse](https://github.com/timrogoz5-afk/umc22-pulse)** &nbsp;·&nbsp; [Скачать<!-- release --> v4.0<!-- /release --> для Windows](https://github.com/timrogoz5-afk/umc22-pulse/releases/latest)<br>Для своей Behringer UMC22 написал ASIO-драйвер на Rust. Теперь могу записывать вокал и гитару на разные дорожки.
-
-**[BrO2](https://github.com/timrogoz5-afk/BrO2)**<br>Браузер на Electron. В него можно перенести закладки и пароли из Chrome.
-
-<details>
-<summary>Вклад в другие проекты</summary>
-
-<!-- projects -->
-- В [BYDLO](https://github.com/endercodezz/BYDLO) добавил проверку задержки серверов и настройку системного прокси в macOS. [74 PR](https://github.com/endercodezz/BYDLO/pulls?q=is%3Apr+is%3Amerged+author%3Atimrogoz5-afk)
-- В [camarades](https://github.com/endercodezz/camarades) собрал лимиты команды, моделей и ключей на одном экране. [6 PR](https://github.com/endercodezz/camarades/pulls?q=is%3Apr+is%3Amerged+author%3Atimrogoz5-afk)
-- В [P3P3DS](https://github.com/endercodezz/P3P3DS) добавил проверку текстур и тесты округления для порта на 3DS. [2 PR](https://github.com/endercodezz/P3P3DS/pulls?q=is%3Apr+is%3Amerged+author%3Atimrogoz5-afk)
-<!-- /projects -->
-
-[Все принятые PR](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Atimrogoz5-afk&type=pullrequests)
-
-</details>
+<p align="center">
+<a href="https://muz.lc/prodbyexx1"><img width="100%" src="assets/studio.svg" alt="prodbyexx1 · FL Studio · Слушать мою музыку"></a><br>
+<a href="https://github.com/timrogoz5-afk/umc22-pulse"><img width="50%" src="assets/pulse.svg" alt="UMC22 Pulse · ASIO-драйвер на Rust для Behringer UMC22, Windows x64"></a><a href="https://github.com/timrogoz5-afk/BrO2"><img width="50%" src="assets/bro2.svg" alt="BrO2 · Браузер на Electron для Windows с импортом из Chrome"></a><br>
+<!-- links -->
+<a href="https://github.com/timrogoz5-afk/umc22-pulse/releases/latest"><img width="33%" src="assets/download-0a7fa3860f.svg" alt="Скачать UMC22 Pulse v4.0 для Windows"></a><a href="https://github.com/search?q=is%3Apublic+is%3Apr+is%3Amerged+author%3Atimrogoz5-afk&amp;type=pullrequests"><img width="34%" src="assets/pulls-a4016c9d72.svg" alt="Принятые PR (84)"></a><a href="https://github.com/timrogoz5-afk?tab=repositories"><img width="33%" src="assets/repos-37d47fc642.svg" alt="Все репозитории"></a>
+<!-- /links -->
+</p>

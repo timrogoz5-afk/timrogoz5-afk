@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 264 56">
+  <title>Скачать Pulse v4.0</title>
+  <style>
+    text { font: 600 16px "Segoe UI", Arial, sans-serif; text-anchor: middle; fill: #ffc69b }
+    .small { display: none }
+    @media (max-width: 190px) {
+      .wide { display: none }
+      .small { display: inline }
+      text { font-size: 26px }
+    }
+  </style>
+  <rect x="0" width="800" height="56" rx="13" fill="#0c1230"/>
+  <path d="M264 14v28 M536 14v28" stroke="#424863" stroke-width="2"/>
+  <g class="wide">
+    <g transform="translate(42 16)"><path fill="#ffa770" d="M8 1h6v9h5v2h-2v2h-2v2h-2v2H9v-2H7v-2H5v-2H3v-2h5z"/>
+    <path fill="#ffd7a0" d="M1 17h3v3h14v-3h3v5H1z"/></g>
+    <text x="149" y="34">Скачать Pulse v4.0</text>
+  </g>
+  <g class="small">
+    <g transform="translate(48 11) scale(1.45)"><path fill="#ffa770" d="M8 1h6v9h5v2h-2v2h-2v2h-2v2H9v-2H7v-2H5v-2H3v-2h5z"/>
+    <path fill="#ffd7a0" d="M1 17h3v3h14v-3h3v5H1z"/></g>
+    <text x="151" y="36">Pulse v4.0</text>
+  </g>
+</svg>
