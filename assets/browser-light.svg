@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 192">
+<title>BrO2</title>
+<style>
+text {font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+.mobile {display:none}
+@media(max-width:550px) {
+  .desktop {display:none}
+  .mobile {display:inline}
+  .title {font-size:29px}
+  .desc {font-size:22px}
+  .stat {font-size:22px}
+}
+@media(prefers-reduced-motion:no-preference) {
+  .fruit {animation:sway 3s ease-in-out infinite;transform-origin:20px 29px}
+  .leaf {animation:wave 3s ease-in-out infinite;transform-origin:22px 15px}
+}
+@keyframes sway {0%,100% {transform:rotate(-7deg)} 50% {transform:translateY(-3px) rotate(8deg)}}
+@keyframes wave {45% {transform:rotate(-13deg)}}
+</style>
+<rect x="0.5" y="0.5" width="839" height="191" rx="7" fill="#f6f8fa" stroke="#d1d9e0"/>
+
+<g transform="translate(26 21)" fill="none" stroke="#59636e" stroke-width="1.6"><path d="M0 17V3Q0 0 3 0H16V15H3a3 3 0 0 0 0 6h1M13 21h3v-6"/><path d="M7 18h3v5l-1.5-1L7 23z"/></g><text class="title" x="57" y="41" text-anchor="start" font-size="23" font-weight="600" fill="#0969da">BrO2</text>
+<text class="desc" x="812" y="40" text-anchor="end" font-size="16" font-weight="400" fill="#59636e">JavaScript · Electron</text>
+<text class="desc" x="26" y="82" text-anchor="start" font-size="19" font-weight="600" fill="#1f2328">Портативный браузер для Windows</text>
+<text class="desc" x="26" y="113" text-anchor="start" font-size="17" font-weight="400" fill="#59636e">Импорт данных из Chrome и автозаполнение паролей.</text>
+<path d="M1 137H839" stroke="#d1d9e0"/><circle cx="32" cy="164" r="5" fill="#1a7f37"/><text class="stat" x="47" y="170" text-anchor="start" font-size="16" font-weight="500" fill="#1f2328">v0.5.1</text>
+<text class="stat" x="157" y="170" text-anchor="start" font-size="16" font-weight="400" fill="#59636e">Скачивания · 4</text>
+<text class="stat" x="812" y="170" text-anchor="end" font-size="16" font-weight="500" fill="#0969da">Открыть проект ↗</text>
+</svg>
