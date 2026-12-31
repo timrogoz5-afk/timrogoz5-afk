@@ -20,7 +20,7 @@ text {font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
 <rect x="0.5" y="0.5" width="839" height="275" rx="7" fill="#f6f8fa" stroke="#d1d9e0"/>
 
 <text class="title" x="26" y="37" text-anchor="start" font-size="19" font-weight="600" fill="#1f2328">Активность на GitHub</text>
-<path d="M1 55H839" stroke="#d1d9e0"/><text class="" x="26" y="98" text-anchor="start" font-size="30" font-weight="600" fill="#1f2328">306</text>
+<path d="M1 55H839" stroke="#d1d9e0"/><text class="" x="26" y="98" text-anchor="start" font-size="30" font-weight="600" fill="#1f2328">307</text>
 <text class="stat" x="26" y="126" text-anchor="start" font-size="16" font-weight="400" fill="#59636e">Вклады за год</text>
 <text class="" x="264" y="98" text-anchor="start" font-size="30" font-weight="600" fill="#1f2328">19</text>
 <text class="stat" x="264" y="126" text-anchor="start" font-size="16" font-weight="400" fill="#59636e">Активные дни за год</text>
