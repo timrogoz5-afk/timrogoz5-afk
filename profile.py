@@ -11,53 +11,44 @@ ASSETS = ROOT / "assets"
 USER = "timrogoz5-afk"
 FILTER = f"is:public is:pr is:merged author:{USER}"
 
-# The three links share a single 800-unit bar. Their widths match the HTML percentages.
-DOWNLOAD = """<path fill="#56d364" d="M8 1h6v9h5v2h-2v2h-2v2h-2v2H9v-2H7v-2H5v-2H3v-2h5z"/>
-    <path fill="#56d364" d="M1 17h3v3h14v-3h3v5H1z"/>"""
-MERGE = """<path fill="#56d364" d="M4 5H7V18H4zM7 8h4v3h3v2h4v3h-5v-2h-3v-2H7z"/>
-    <path fill="#56d364" fill-rule="evenodd" d="M3 0H8V2h2v5H8v2H3V7H1V2h2zM4 3v3h3V3z M3 14h5v2h2v5H8v2H3v-2H1v-5h2zM4 17v3h3v-3z M15 10h5v2h2v5h-2v2h-5v-2h-2v-5h2zM16 13v3h3v-3z"/>"""
-FOLDER = """<path fill="#56d364" d="M1 2h9v2h2v1h9v2h2v12h-2v2H1z"/>
-    <path fill="#56d364" d="M0 9h23v10h-2v2H2v-2H0z"/>
-    <path fill="#56d364" d="M0 9h23v2H0z"/>"""
+DOWNLOAD = '<path d="M12 2v13m-6-6 6 6 6-6M3 16v5h18v-5"/>'
+MERGE = '<circle cx="6" cy="5" r="3"/><circle cx="6" cy="19" r="3"/><circle cx="18" cy="16" r="3"/><path d="M6 8v8M6 8q1 8 9 8"/>'
+FOLDER = '<path d="M2 5h8l2 3h10v12H2z"/>'
 
 
-def shortcut(name, offset, width, icon, color, label, short):
-    icon_x = {'download': 90, 'pulls': 83, 'repos': 68}[name]
-    mobile_x = {'download': 84, 'pulls': 61, 'repos': 75}[name]
-    svg = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} 56">
+def shortcut(name, offset, width, icon, label, short):
+    start = {"download": 36, "pulls": 46, "repos": 56}[name]
+    compact = {"download": 35, "pulls": 58, "repos": 50}[name]
+    svg = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} 62">
   <title>{label}</title>
   <style>
-    text {{ font: 600 16px "Segoe UI", Arial, sans-serif; text-anchor: middle; fill: {color} }}
-    .small {{ display: none }}
-    @media (max-width: 190px) {{
-      .wide {{ display: none }}
-      .small {{ display: inline }}
-      text {{ font-size: 26px }}
+    text {{font:500 16px "Segoe UI",Arial,sans-serif;fill:#c9d1d9}}
+    .small {{display:none}}
+    @media (max-width:190px) {{
+      .wide {{display:none}}
+      .small {{display:inline}}
+      text {{font-size:24px}}
     }}
-    @media (prefers-reduced-motion: no-preference) {{
-      .download {{ animation: drop 2.8s ease-in-out infinite }}
-      .pulls {{ animation: fade 2.8s ease-in-out infinite -.9s }}
-      .repos {{ animation: tilt 2.8s ease-in-out infinite -1.8s; transform-origin: 12px 21px }}
+    @media (prefers-reduced-motion:no-preference) {{
+      .icon {{animation:highlight 4.5s ease-in-out infinite -{offset/176:.1f}s}}
     }}
-    @keyframes drop {{ 0%,40%,100% {{ transform: translateY(0) }} 20% {{ transform: translateY(3px) }} }}
-    @keyframes fade {{ 0%,40%,100% {{ opacity:1 }} 20% {{ opacity:.48 }} }}
-    @keyframes tilt {{ 0%,40%,100% {{ transform: rotate(0) }} 20% {{ transform: rotate(-9deg) }} }}
+    @keyframes highlight {{0%,65%,100% {{stroke:#9198a1}} 83% {{stroke:#7ee787}}}}
   </style>
-  <rect x="{-offset}" width="800" height="56" rx="8" fill="#161b22"/>
-  <path d="M{264-offset} 14v28 M{536-offset} 14v28" stroke="#3d444d" stroke-width="2"/>
-  <g class="wide">
-    <g transform="translate({width//2-icon_x} 16)"><g class="{name}">{icon}</g></g>
-    <text x="{width//2+17}" y="34">{label}</text>
-  </g>
-  <g class="small">
-    <g transform="translate({width//2-mobile_x} 11) scale(1.45)"><g class="{name}">{icon}</g></g>
-    <text x="{width//2+19}" y="36">{short}</text>
+  <path transform="translate({-offset} 0)" fill="#161b22" stroke="#30363d" d="M.5 .5H799.5V49Q799.5 61.5 787 61.5H13Q.5 61.5 .5 49Z"/>
+  <g stroke="#9198a1" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <g class="wide" transform="translate({start} 19)">
+      <g class="icon">{icon}</g><text stroke="none" x="34" y="18">{label}</text>
+    </g>
+    <g class="small" transform="translate({compact} 16)">
+      <g class="icon" transform="scale(1.25)">{icon}</g><text stroke="none" x="40" y="23">{short}</text>
+    </g>
   </g>
 </svg>
 '''.encode()
     file = ASSETS / f"{name}-{hashlib.sha256(svg).hexdigest()[:10]}.svg"
     file.write_bytes(svg)
     return file
+
 
 
 def refresh():
@@ -75,9 +66,9 @@ def refresh():
         raise RuntimeError("Empty pull request search")
 
     pulse = f"Pulse {tag}".rstrip()
-    download = shortcut("download", 0, 264, DOWNLOAD, "#e6edf3", f"Скачать {pulse}", pulse)
-    pulls = shortcut("pulls", 264, 272, MERGE, "#e6edf3", f"Принятые PR · {count}", f"{count} PR")
-    repos = shortcut("repos", 536, 264, FOLDER, "#e6edf3", "Репозитории", "Проекты")
+    download = shortcut("download", 0, 264, DOWNLOAD, f"Скачать {pulse}", pulse)
+    pulls = shortcut("pulls", 264, 272, MERGE, f"Принятые PR · {count}", f"{count} PR")
+    repos = shortcut("repos", 536, 264, FOLDER, "Репозитории", "Проекты")
 
     start, end = "<!-- links -->", "<!-- /links -->"
     readme = ROOT / "README.md"
