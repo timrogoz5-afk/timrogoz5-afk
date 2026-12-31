@@ -1,7 +1,10 @@
-<p align="center">
-<a href="https://muz.lc/prodbyexx1"><img width="100%" src="assets/studio.svg" alt="prodbyexx1 · FL Studio · Слушать мою музыку"></a><br>
-<a href="https://github.com/timrogoz5-afk/umc22-pulse"><img width="50%" src="assets/pulse.svg" alt="UMC22 Pulse · ASIO-драйвер на Rust для Behringer UMC22, Windows x64"></a><a href="https://github.com/timrogoz5-afk/BrO2"><img width="50%" src="assets/bro2.svg" alt="BrO2 · Браузер на Electron для Windows с импортом из Chrome"></a><br>
+[![prodbyexx1 — слушать музыку](assets/studio.svg)](https://muz.lc/prodbyexx1)
+
+Пишу музыку в FL Studio и делаю софт для Windows.
+
+- **[UMC22 Pulse](https://github.com/timrogoz5-afk/umc22-pulse)** — ASIO-драйвер на Rust для аудиоинтерфейса Behringer UMC22.
+- **[BrO2](https://github.com/timrogoz5-afk/BrO2)** — браузер на Electron с импортом данных из Chrome.
+
 <!-- links -->
-<a href="https://github.com/timrogoz5-afk/umc22-pulse/releases/latest"><img width="33%" src="assets/download-0a7fa3860f.svg" alt="Скачать UMC22 Pulse v4.0 для Windows"></a><a href="https://github.com/search?q=is%3Apublic+is%3Apr+is%3Amerged+author%3Atimrogoz5-afk&amp;type=pullrequests"><img width="34%" src="assets/pulls-a4016c9d72.svg" alt="Принятые PR (84)"></a><a href="https://github.com/timrogoz5-afk?tab=repositories"><img width="33%" src="assets/repos-37d47fc642.svg" alt="Все репозитории"></a>
+[Скачать Pulse v4.0](https://github.com/timrogoz5-afk/umc22-pulse/releases/latest) · [Принятые PR (84)](https://github.com/search?q=is%3Apublic+is%3Apr+is%3Amerged+author%3Atimrogoz5-afk&type=pullrequests) · [Все репозитории](https://github.com/timrogoz5-afk?tab=repositories)
 <!-- /links -->
-</p>

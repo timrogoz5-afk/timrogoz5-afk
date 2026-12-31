@@ -1,6 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 2172 750" role="img">
 <title>prodbyexx1 · FL Studio · Слушать музыку</title>
 <style>
+  /* Keep the original animation and use GitHub's neutral and link colors. */
+  use, #brand, .beat, .light, #meteor { filter: grayscale(1) }
+  #artist path { fill: #f0f6fc }
+  #listen rect { fill: #79c0ff }
+  #listen path { fill: #0d1117 }
 @media (max-width: 520px) {
     #brand { transform: translate(-56px,-51px) scale(1.34) }
     #artist { transform: translate(-53px,6px) scale(1.055) }
